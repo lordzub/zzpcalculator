@@ -15,59 +15,59 @@
         "rate": 0.495
       }
     ],
-    "status": "voorstel",
-    "source": "https://www.eerstekamer.nl/9370000/1/j9vvkfvj6b325az/vn2qnxn9tkum/f=y.pdf",
-    "note": "Belastingplan 2027 zoals aangenomen door de Tweede Kamer op 12 november 2026 (gewijzigd voorstel, art. 2.10: 8,19% + 27,65% premie volksverzekeringen = 35,84%; 38,02%; 49,50%). Amendementen 37022-42 en -80 verlaagden de tarieven. De Eerste Kamer stemt naar verwachting op 15 december 2026."
+    "status": "definitief",
+    "source": "https://www.eerstekamer.nl/behandeling/20261112/gewijzigd_voorstel_van_wet_2/document3/f=/vn2qnxn9tkum.pdf",
+    "note": "Belastingplan 2027 aangenomen door de Eerste Kamer op 15 december 2026. Tarieven volgens art. 2.10 van het aangenomen voorstel (inclusief amendementen 37022-42 en -80): 35,84% tot € 39.337, 38,02% tot € 80.819, 49,50% daarboven. Bevestigd door de Belastingdienst (voorlopige aanslag 2027)."
   },
   "algemeneHeffingskorting": {
     "value": [
       {
         "from": 0,
         "to": 30910,
-        "base": 3154,
+        "base": 3164,
         "rate": 0
       },
       {
         "from": 30910,
         "to": null,
-        "base": 3154,
-        "rate": -0.0635
+        "base": 3164,
+        "rate": -0.0634
       }
     ],
-    "status": "voorstel",
-    "source": "https://www.kennisdomein.nl/financieel/belastingschijven/",
-    "note": "Afbouwpunt hangt af van het minimumloon, dat in november 2026 wordt vastgesteld."
+    "status": "definitief",
+    "source": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+    "note": "Belastingdienst, tarieven 2027 (onder AOW-leeftijd): maximaal € 3.164, afbouw 6,340% boven € 30.910, € 0 vanaf € 80.819."
   },
   "arbeidskorting": {
     "value": [
       {
         "from": 0,
-        "to": 12114,
+        "to": 12438,
         "base": 0,
-        "rate": 0.09427109
+        "rate": 0.08273034
       },
       {
-        "from": 12114,
-        "to": 26168,
-        "base": 1142,
-        "rate": 0.31008965
+        "from": 12438,
+        "to": 26865,
+        "base": 1029,
+        "rate": 0.30297359
       },
       {
-        "from": 26168,
-        "to": 47834,
-        "base": 5500,
-        "rate": 0.0179544
+        "from": 26865,
+        "to": 47784,
+        "base": 5400,
+        "rate": 0.01869114
       },
       {
-        "from": 47834,
+        "from": 47784,
         "to": null,
-        "base": 5889,
+        "base": 5791,
         "rate": -0.0651
       }
     ],
-    "status": "voorstel",
-    "source": "https://www.taxence.nl/nieuws/tweede-nota-van-wijziging-belastingplan-2027/",
-    "note": "Let op: amendement 37022-42 (aangenomen 12 november 2026) verhoogt de drie knikpunten van de arbeidskorting met € 17 in plaats van de voorgenomen € 133. Het maximum van € 5.889 en de schijfgrenzen (12114 en 26168, schatting) zijn daardoor waarschijnlijk te hoog; vervangen zodra de officiële tabel 2027 verschijnt (december)."
+    "status": "definitief",
+    "source": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2027",
+    "note": "Officiële tabel arbeidskorting 2027 (Belastingdienst, bijgewerkt 15 december 2026): 8,273% tot € 12.438; € 1.029 + 30,297% tot € 26.865; € 5.400 + 1,869% tot € 47.784; € 5.791 − 6,510% daarboven (€ 0 vanaf € 136.740). Verwerkt amendement 37022-42 (+€ 17 per knikpunt). Let op: de pagina Fiscale informatie 2027 noemt € 5.500 als basis van de derde schijf; dat sluit rekenkundig niet aan en is vermoedelijk een tikfout."
   },
   "zelfstandigenaftrek": {
     "value": 900,
@@ -77,9 +77,9 @@
   },
   "startersaftrek": {
     "value": 10,
-    "status": "voorstel",
-    "source": "https://www.rijksfinancien.nl/sites/default/files/bestanden/belastingplan-2027/wetsvoorstel-belastingplan-2027/Wetsvoorstel-Belastingplan-2027.pdf",
-    "note": "Het Belastingplan 2027 verlaagt de startersaftrek naar €10 en schaft hem in 2028 af."
+    "status": "definitief",
+    "source": "https://www.eerstekamer.nl/behandeling/20261112/gewijzigd_voorstel_van_wet_2/document3/f=/vn2qnxn9tkum.pdf",
+    "note": "Belastingplan 2027 aangenomen door de Eerste Kamer op 15 december 2026. De startersaftrek wordt € 10 in 2027 (art. 3.76, onderdeel I.G) en vervalt vanaf 2028."
   },
   "urencriterium": {
     "value": 1225,
@@ -88,8 +88,9 @@
   },
   "mkbWinstvrijstelling": {
     "value": 0.127,
-    "status": "voorstel",
-    "source": "https://www.rijksfinancien.nl/sites/default/files/bestanden/belastingplan-2027/wetsvoorstel-belastingplan-2027/Wetsvoorstel-Belastingplan-2027.pdf"
+    "status": "definitief",
+    "source": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/inkomstenbelasting_voor_ondernemers/mkb_winstvrijstelling",
+    "note": "Het Belastingplan 2027 (aangenomen 15 december 2026) wijzigt art. 3.79a Wet IB 2001 niet; het percentage blijft 12,7%."
   },
   "zvwOndernemer": {
     "value": {
@@ -120,8 +121,9 @@
         "rate": 0.258
       }
     ],
-    "status": "voorstel",
-    "source": "https://www.sra.nl/~/media/SRAnieuwsbank/Documenten/MMM/Miljoenennota/Special-Miljoenennota-2027-DDJ"
+    "status": "definitief",
+    "source": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting",
+    "note": "Het Belastingplan 2027 (aangenomen 15 december 2026) wijzigt art. 22 Wet Vpb 1969 niet; 19% tot en met € 200.000, 25,8% daarboven."
   },
   "box2": {
     "value": [
@@ -134,9 +136,9 @@
         "rate": 0.31
       }
     ],
-    "status": "voorstel",
-    "source": "https://www.eerstekamer.nl/9370000/1/j9vvkfvj6b325az/vn2qnxn9tkum/f=y.pdf",
-    "note": "Amendement 37022-80 (aangenomen 12 november 2026): de schijfgrens wordt in 2027 t/m 2031 niet geïndexeerd en blijft € 68.843 (bedrag 2026). Eerste Kamer stemt naar verwachting op 15 december 2026."
+    "status": "definitief",
+    "source": "https://www.eerstekamer.nl/behandeling/20261112/gewijzigd_voorstel_van_wet_2/document3/f=/vn2qnxn9tkum.pdf",
+    "note": "Belastingplan 2027 aangenomen door de Eerste Kamer op 15 december 2026. Amendement 37022-80 (art. XLVIIIB): de schijfgrens wordt in 2027 t/m 2031 niet geïndexeerd en blijft € 68.843; tarieven 24,5% en 31% ongewijzigd."
   },
   "gebruikelijkLoon": {
     "value": 58000,

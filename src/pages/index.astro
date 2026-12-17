@@ -18,12 +18,12 @@ const timeline = [
   { when: '1 januari 2025', what: `Zelfstandigenaftrek ${eur(r25.zelfstandigenaftrek.value)}. De Belastingdienst handhaaft weer op schijnzelfstandigheid (wet DBA).` },
   { when: '1 januari 2026', what: `Zelfstandigenaftrek ${eur(r26.zelfstandigenaftrek.value)}.` },
   { when: '31 december 2026', what: `Rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief tot en met ${eur(r26.rechtsvermoedenDrempel.value ?? 38)}.` },
-  { when: '1 januari 2027', what: `Zelfstandigenaftrek ${eur(r27.zelfstandigenaftrek.value)}. Voorstel: startersaftrek omlaag naar ${eur(r27.startersaftrek.value)}.` },
+  { when: '1 januari 2027', what: `Zelfstandigenaftrek ${eur(r27.zelfstandigenaftrek.value)}. Startersaftrek omlaag naar ${eur(r27.startersaftrek.value)} (Belastingplan 2027, aangenomen op 15 december 2026).` },
 ];
 
 const description = 'Gratis rekenhulpen voor zzp\'ers met de regels van 2025, 2026 en 2027: rechtsvermoeden-check, netto inkomen, zelfstandigenaftrek, uurtarief en BV of eenmanszaak. Met bronnen bij elke uitkomst.';
 ---
-<Layout title={`${SITE.name}: rekenhulpen voor zzp'ers (2025-2027)`} description={description} updated="2026-10-19"
+<Layout title={`${SITE.name}: rekenhulpen voor zzp'ers (2025-2027)`} description={description} updated="2026-12-17"
   jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: 'https://' + SITE.domain, inLanguage: 'nl-NL' }]}>
   <div class="wrap hero">
     <h1>Rekenhulpen voor zzp'ers, met de regels van 2025, 2026 en 2027</h1>
@@ -49,7 +49,7 @@ const description = 'Gratis rekenhulpen voor zzp\'ers met de regels van 2025, 20
           <li><time>{t.when}</time><p>{t.what}</p></li>
         ))}
       </ol>
-      <p class="hint">Cijfers voor 2027 zijn deels voorlopig tot de Eerste Kamer het Belastingplan 2027 heeft aangenomen, naar verwachting half december 2026. We werken de rekenhulpen dan bij.</p>
+      <p class="hint">De Eerste Kamer heeft het Belastingplan 2027 op 15 december 2026 aangenomen; de tarieven en aftrekposten voor 2027 zijn definitief. Alleen het gebruikelijk loon en de rechtsvermoedendrempel voor 2027 zijn nog voorlopig.</p>
     </section>
   </div>
 </Layout>

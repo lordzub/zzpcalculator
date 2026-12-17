@@ -27,7 +27,7 @@ const jsonLd = [toolSchema(title, new URL('/zelfstandigenaftrek-2027', 'https://
 <Layout title={`Zelfstandigenaftrek 2027 berekenen | ${SITE.name}`} description={description} updated="2026-10-19" jsonLd={jsonLd} crumbs={[{ name: 'Zelfstandigenaftrek 2027', href: '/zelfstandigenaftrek-2027' }]}>
   <div class="wrap hero">
     <h1>Zelfstandigenaftrek 2027: wat kost het je?</h1>
-    <Answer><p>De zelfstandigenaftrek is in 2027 <strong>{eur(r27.zelfstandigenaftrek.value)}</strong> <Src r={r27.zelfstandigenaftrek} />, na {eur(r26.zelfstandigenaftrek.value)} in 2026 en {eur(r25.zelfstandigenaftrek.value)} in 2025. De startersaftrek gaat volgens het Belastingplan 2027 naar {eur(r27.startersaftrek.value)} <Src r={r27.startersaftrek} />. Vul je winst in en zie wat dat jou netto kost.</p></Answer>
+    <Answer><p>De zelfstandigenaftrek is in 2027 <strong>{eur(r27.zelfstandigenaftrek.value)}</strong> <Src r={r27.zelfstandigenaftrek} />, na {eur(r26.zelfstandigenaftrek.value)} in 2026 en {eur(r25.zelfstandigenaftrek.value)} in 2025. De startersaftrek gaat volgens het Belastingplan 2027 (aangenomen op 15 december 2026) naar {eur(r27.startersaftrek.value)} <Src r={r27.startersaftrek} />. Vul je winst in en zie wat dat jou netto kost.</p></Answer>
     <NettoCalc client:load focus="aftrek" />
   </div>
 

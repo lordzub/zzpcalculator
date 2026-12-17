@@ -806,9 +806,9 @@
   },
   "expected": {
    "belastbareWinst": 27150.3,
-   "inkomstenbelasting": 971.96,
+   "inkomstenbelasting": 1070.69,
    "zvw": 1362.95,
-   "netto": 29665.1
+   "netto": 29566.37
   }
  },
  {
@@ -822,9 +822,9 @@
   },
   "expected": {
    "belastbareWinst": 34125.57,
-   "inkomstenbelasting": 3532.45,
+   "inkomstenbelasting": 3624.96,
    "zvw": 1713.1,
-   "netto": 34754.45
+   "netto": 34661.93
   }
  },
  {
@@ -838,9 +838,9 @@
   },
   "expected": {
    "belastbareWinst": 46356.3,
-   "inkomstenbelasting": 9106.37,
+   "inkomstenbelasting": 9196.08,
    "zvw": 2327.09,
-   "netto": 42566.55
+   "netto": 42476.84
   }
  },
  {
@@ -854,9 +854,9 @@
   },
   "expected": {
    "belastbareWinst": 62070.3,
-   "inkomstenbelasting": 17250.47,
+   "inkomstenbelasting": 17338.61,
    "zvw": 3115.93,
-   "netto": 51633.6
+   "netto": 51545.46
   }
  },
  {
@@ -870,9 +870,9 @@
   },
   "expected": {
    "belastbareWinst": 62856.0,
-   "inkomstenbelasting": 17599.08,
+   "inkomstenbelasting": 17687.14,
    "zvw": 3155.37,
-   "netto": 51245.55
+   "netto": 51157.49
   }
  },
  {
@@ -886,9 +886,9 @@
   },
   "expected": {
    "belastbareWinst": 77784.3,
-   "inkomstenbelasting": 26448.55,
+   "inkomstenbelasting": 26535.12,
    "zvw": 3904.77,
-   "netto": 59646.68
+   "netto": 59560.11
   }
  },
  {
@@ -902,9 +902,9 @@
   },
   "expected": {
    "belastbareWinst": 77775.57,
-   "inkomstenbelasting": 26444.67,
+   "inkomstenbelasting": 26531.24,
    "zvw": 3904.33,
-   "netto": 59650.99
+   "netto": 59564.42
   }
  },
  {
@@ -918,9 +918,9 @@
   },
   "expected": {
    "belastbareWinst": 99609.3,
-   "inkomstenbelasting": 39421.39,
+   "inkomstenbelasting": 39522.65,
    "zvw": 4143.66,
-   "netto": 71434.95
+   "netto": 71333.69
   }
  },
  {
@@ -998,9 +998,9 @@
   },
   "expected": {
    "belastbareWinst": 34134.3,
-   "inkomstenbelasting": 3536.13,
+   "inkomstenbelasting": 3628.65,
    "zvw": 1713.54,
-   "netto": 34750.33
+   "netto": 34657.81
   }
  },
  {
@@ -1014,9 +1014,9 @@
   },
   "expected": {
    "belastbareWinst": 34920.0,
-   "inkomstenbelasting": 3867.62,
+   "inkomstenbelasting": 3960.05,
    "zvw": 1752.98,
-   "netto": 34379.4
+   "netto": 34286.96
   }
  },
  {
@@ -1030,9 +1030,9 @@
   },
   "expected": {
    "belastbareWinst": 67299.57,
-   "inkomstenbelasting": 19961.29,
+   "inkomstenbelasting": 20048.91,
    "zvw": 3378.44,
-   "netto": 54660.27
+   "netto": 54572.65
   }
  },
  {
@@ -1046,9 +1046,9 @@
   },
   "expected": {
    "belastbareWinst": 58578.3,
-   "inkomstenbelasting": 15440.67,
+   "inkomstenbelasting": 15529.15,
    "zvw": 2940.63,
-   "netto": 49618.7
+   "netto": 49530.21
   }
  },
  {
@@ -1062,9 +1062,9 @@
   },
   "expected": {
    "belastbareWinst": 86514.3,
-   "inkomstenbelasting": 31744.18,
+   "inkomstenbelasting": 31845.43,
    "zvw": 4143.66,
-   "netto": 64112.17
+   "netto": 64010.91
   }
  },
  {
@@ -1078,9 +1078,9 @@
   },
   "expected": {
    "belastbareWinst": 41118.3,
-   "inkomstenbelasting": 6391.66,
+   "inkomstenbelasting": 6481.9,
    "zvw": 2064.14,
-   "netto": 39544.2
+   "netto": 39453.96
   }
  },
  {
@@ -1110,7 +1110,7 @@
    "salaris": 54107.46,
    "vpb": 0.0,
    "box2": 0.0,
-   "netto": 41554.91
+   "netto": 41465.98
   }
  },
  {
@@ -1124,7 +1124,7 @@
    "salaris": 58000,
    "vpb": 6814.05,
    "box2": 7117.09,
-   "netto": 65399.19
+   "netto": 65310.64
   }
  },
  {
@@ -1138,7 +1138,7 @@
    "salaris": 58000,
    "vpb": 16314.05,
    "box2": 17085.5,
-   "netto": 95930.77
+   "netto": 95842.23
   }
  },
  {
@@ -1152,7 +1152,7 @@
    "salaris": 58000,
    "vpb": 35219.05,
    "box2": 42069.95,
-   "netto": 151541.32
+   "netto": 151452.78
   }
  },
  {
@@ -1166,7 +1166,7 @@
    "salaris": 35757.97,
    "vpb": 0.0,
    "box2": 0.0,
-   "netto": 31460.65
+   "netto": 31365.17
   }
  }
 ]

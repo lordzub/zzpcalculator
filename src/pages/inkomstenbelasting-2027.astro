@@ -27,12 +27,12 @@ const rows = winsten.map((w) => {
 const at60 = rows.find((x) => x.w === 60000)!;
 
 const title = 'Inkomstenbelasting 2027 voor zzp\'ers: schijven en tarieven';
-const description = `De belastingschijven van 2027 voor zzp'ers: ${b27.map((b) => pct(b.rate)).join(', ')} (voorstel). Zie hoeveel inkomstenbelasting en Zvw je in 2027 betaalt bij jouw winst, vergeleken met 2026.`;
+const description = `De belastingschijven van 2027 voor zzp'ers: ${b27.map((b) => pct(b.rate)).join(', ')}. Zie hoeveel inkomstenbelasting en Zvw je in 2027 betaalt bij jouw winst, vergeleken met 2026.`;
 
 const faq = [
   { q: 'Wat zijn de belastingschijven in 2027?', a: `<p>Volgens het Belastingplan 2027 (${r27.box1Brackets.status}): ${b27.map((b, i) => `${pct(b.rate)} ${label(b27, i)}`).join(', ')}. In 2026 was dat ${b26.map((b, i) => `${pct(b.rate)} ${label(b26, i)}`).join(', ')}.</p>` },
   { q: 'Betaalt een zzp\'er dezelfde inkomstenbelasting als een werknemer?', a: `<p>Dezelfde schijven, maar over een lager bedrag. Je trekt eerst de zelfstandigenaftrek (${eur(r27.zelfstandigenaftrek.value)} in 2027) en de MKB-winstvrijstelling (${pct(r27.mkbWinstvrijstelling.value)}) van je winst af. Daarnaast betaal je zelf de bijdrage Zvw (${pct(r27.zvwOndernemer.value.rate)} in 2027, ${r27.zvwOndernemer.status}); bij een werknemer betaalt de werkgever die.</p>` },
-  { q: 'Wanneer zijn de tarieven van 2027 definitief?', a: '<p>De Eerste Kamer stemt naar verwachting half december 2026 over het Belastingplan 2027. Daarna zetten we de cijfers op deze site van voorstel naar definitief.</p>' },
+  { q: 'Wanneer zijn de tarieven van 2027 definitief?', a: '<p>Ze zijn definitief: de Eerste Kamer heeft het Belastingplan 2027 op 15 december 2026 aangenomen. De Belastingdienst gebruikt dezelfde schijven voor de voorlopige aanslag 2027.</p>' },
   { q: 'Wat is de tariefcorrectie?', a: `<p>Valt je inkomen in het toptarief (${pct(b27[2].rate)}), dan leveren je ondernemersaftrek en MKB-winstvrijstelling maar ${pct(b27[1].rate)} voordeel op. Het verschil betaal je als tariefcorrectie. De rekenhulp rekent dat mee.</p>` },
 ];
 const jsonLd = [faqSchema(faq)];

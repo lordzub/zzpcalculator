@@ -28,14 +28,14 @@ const changes = [
   { what: 'Grens box 2', from: eur(a.box2.value[0].upTo!), to: eur(b.box2.value[0].upTo!), r: b.box2 },
 ];
 const title = 'Wat verandert er in 2027 voor zzp\'ers?';
-const description = `De belangrijkste wijzigingen voor zzp'ers in 2027: zelfstandigenaftrek ${eur(b.zelfstandigenaftrek.value)}, startersaftrek naar ${eur(b.startersaftrek.value)} (voorstel), nieuwe tarieven en het rechtsvermoeden bij ${eur(b.rechtsvermoedenDrempel.value ?? 38)} per uur. Met bedragen en bronnen.`;
+const description = `De belangrijkste wijzigingen voor zzp'ers in 2027: zelfstandigenaftrek ${eur(b.zelfstandigenaftrek.value)}, startersaftrek naar ${eur(b.startersaftrek.value)}, nieuwe tarieven en het rechtsvermoeden bij ${eur(b.rechtsvermoedenDrempel.value ?? 38)} per uur. Met bedragen en bronnen.`;
 ---
 <Layout title={`${title} | ${SITE.name}`} description={description} updated={CONTENT_UPDATED} pageType="Article"
   crumbs={[{ name: 'Wat verandert er in 2027', href: '/wat-verandert-er-2027' }]}>
   <div class="wrap prose hero">
     <h1>Wat verandert er in 2027 voor zzp'ers?</h1>
     <Answer>
-      <p>In 2027 daalt de zelfstandigenaftrek van {eur(a.zelfstandigenaftrek.value)} naar <strong>{eur(b.zelfstandigenaftrek.value)}</strong> <Src r={b.zelfstandigenaftrek} />, en het Belastingplan 2027 stelt voor de startersaftrek te verlagen van {eur(a.startersaftrek.value)} naar <strong>{eur(b.startersaftrek.value)}</strong> <Src r={b.startersaftrek} />. Vanaf 31 december 2026 geldt bovendien het rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief tot en met {eur2(b.rechtsvermoedenDrempel.value ?? 38)}.</p>
+      <p>In 2027 daalt de zelfstandigenaftrek van {eur(a.zelfstandigenaftrek.value)} naar <strong>{eur(b.zelfstandigenaftrek.value)}</strong> <Src r={b.zelfstandigenaftrek} />, en de startersaftrek gaat van {eur(a.startersaftrek.value)} naar <strong>{eur(b.startersaftrek.value)}</strong> <Src r={b.startersaftrek} />. De Eerste Kamer heeft het Belastingplan 2027 op 15 december 2026 aangenomen. Vanaf 31 december 2026 geldt bovendien het rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief tot en met {eur2(b.rechtsvermoedenDrempel.value ?? 38)}.</p>
     </Answer>
 
     <h2>Alle wijzigingen op een rij</h2>
@@ -62,7 +62,7 @@ const description = `De belangrijkste wijzigingen voor zzp'ers in 2027: zelfstan
     <h2>Belangrijke data</h2>
     <ul>
       <li><strong>November 2026:</strong> minimumloon en Zvw-percentages voor 2027 worden vastgesteld.</li>
-      <li><strong>Half december 2026:</strong> de Eerste Kamer stemt over het Belastingplan 2027. Daarna werken we de cijfers bij van voorstel naar definitief.</li>
+      <li><strong>15 december 2026:</strong> de Eerste Kamer neemt het Belastingplan 2027 aan. De tarieven, heffingskortingen en aftrekposten voor 2027 zijn daarmee definitief.</li>
       <li><strong>31 december 2026:</strong> het rechtsvermoeden bij een laag uurtarief gaat in. <a href="/rechtsvermoeden-check">Check je tarief</a>.</li>
       <li><strong>1 januari 2027:</strong> de nieuwe tarieven en aftrekposten gaan in.</li>
     </ul>
