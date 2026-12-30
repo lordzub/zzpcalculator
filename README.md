@@ -54,5 +54,5 @@ CI (`.github/workflows/ci.yml`) runs the tests before the build, so a mismatch b
 - [ ] Affiliate links in `src/site.ts` are placeholders (`pending: true`) until Daisycon approves.
 - [ ] 2027 figures marked voorstel/voorlopig: update after the Eerste Kamer vote (mid-December 2026), the minimumloon (November) and the Zvw regeling (November).
 - [ ] 2027 arbeidskorting band thresholds are estimates (2026 × 1.01248); replace when the official table is published.
-- [ ] Rechtsvermoeden threshold for 2027: €38 until an indexed amount is announced.
-- [ ] 2027 gebruikelijk loon: uses €58,000 until published (late December).
+- [x] Rechtsvermoeden threshold for 2027: €39 from 1 January 2027 (€38 on 31 December 2026), Stcrt. 2026, 44362.
+- [x] 2027 gebruikelijk loon: €60,000, Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889).

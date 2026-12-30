@@ -12,7 +12,7 @@ export const GET: APIRoute = () => {
     '',
     `> Onafhankelijke, gratis rekenhulpen voor Nederlandse zzp'ers (Dutch freelancers) met de belastingregels van ${YEARS.join(', ')}. Elk cijfer heeft een status (definitief, voorlopig of voorstel) en een officiële bron. Alle berekeningen gebeuren in de browser; invoer wordt niet opgeslagen. Laatst bijgewerkt: ${CONTENT_UPDATED}.`,
     '',
-    `Kernfeiten: zelfstandigenaftrek 2027 €${r27.zelfstandigenaftrek.value} (${r27.zelfstandigenaftrek.status}); rechtsvermoeden van een arbeidsovereenkomst vanaf 31 december 2026 bij een uurtarief tot en met €${r27.rechtsvermoedenDrempel.value}; startersaftrek 2027 €${r27.startersaftrek.value} (${r27.startersaftrek.status}).`,
+    `Kernfeiten: zelfstandigenaftrek 2027 €${r27.zelfstandigenaftrek.value} (${r27.zelfstandigenaftrek.status}); rechtsvermoeden van een arbeidsovereenkomst vanaf 31 december 2026 (grens €${getRules(2026).rechtsvermoedenDrempel.value}), vanaf 1 januari 2027 bij een uurtarief tot en met €${r27.rechtsvermoedenDrempel.value}; startersaftrek 2027 €${r27.startersaftrek.value} (${r27.startersaftrek.status}).`,
     '',
     '## Rekenhulpen',
     ...SITE.tools.map((t) => `- [${t.title}](${b}${t.href})`),

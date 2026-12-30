@@ -9,20 +9,21 @@ import { SITE } from '../../site';
 
 const r = getRules(2027);
 const d = r.rechtsvermoedenDrempel.value ?? 38;
+const d26 = getRules(2026).rechtsvermoedenDrempel.value ?? 38;
 const tarieven = [30, 32, 34, 35, 36, 37, 37.5, 38, 38.5, 39, 40, 42, 45, 50];
 const vast = [
   { bedrag: 1500, uren: 40 }, { bedrag: 3000, uren: 80 }, { bedrag: 6000, uren: 160 },
   { bedrag: 6000, uren: 150 }, { bedrag: 12000, uren: 300 }, { bedrag: 20000, uren: 500 },
 ];
 const title = `Rechtsvermoeden zzp: welke tarieven vallen onder de grens van ${eur(d)}?`;
-const description = `Tabel: welke uurtarieven en vaste prijzen vallen vanaf 31 december 2026 onder het rechtsvermoeden van een arbeidsovereenkomst (tot en met ${eur(d)} per uur)?`;
+const description = `Tabel: welke uurtarieven en vaste prijzen vallen vanaf 1 januari 2027 onder het rechtsvermoeden van een arbeidsovereenkomst (tot en met ${eur(d)} per uur)?`;
 ---
 <Layout title={`${title} | ${SITE.name}`} description={description} updated={CONTENT_UPDATED}
   crumbs={[{ name: 'Tariefcheck', href: '/rechtsvermoeden-check' }, { name: 'Tarieven', href: '/rechtsvermoeden-check/tarieven' }]}>
   <div class="wrap prose hero">
     <h1>Welke tarieven vallen onder het rechtsvermoeden?</h1>
     <Answer>
-      <p>Vanaf <strong>31 december 2026</strong> geldt een rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief van <strong>{eur(d)} of lager</strong> (zonder btw) <Src r={r.rechtsvermoedenDrempel} />. Precies {eur2(d)} valt er dus ook onder; {eur2(d + 0.01)} niet.</p>
+      <p>Vanaf <strong>1 januari 2027</strong> geldt een rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief van <strong>{eur(d)} of lager</strong> (zonder btw) <Src r={r.rechtsvermoedenDrempel} />. Precies {eur2(d)} valt er dus ook onder; {eur2(d + 0.01)} niet. De wet geldt al vanaf 31 december 2026, op die dag met een grens van {eur(d26)}. De tabel hieronder gaat uit van de grens vanaf 1 januari 2027.</p>
     </Answer>
 
     <h2>Uurtarieven</h2>

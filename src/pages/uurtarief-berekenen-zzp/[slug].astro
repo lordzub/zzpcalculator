@@ -61,7 +61,7 @@ const description = `Voor ${eur(netto)} netto per maand heb je als zzp'er in ${M
       </table>
     </div>
     <p class="note">
-      {drempel != null && <>* Op of onder de tariefgrens van het rechtsvermoeden ({eur2(drempel)} per uur) <Src r={r27.rechtsvermoedenDrempel} />. </>}
+      {drempel != null && <>* Op of onder de tariefgrens van het rechtsvermoeden ({eur2(drempel)} per uur in {MAIN}) <Src r={r27.rechtsvermoedenDrempel} />. </>}
       Belasting berekend met de zelfstandigenaftrek van {eur(r27.zelfstandigenaftrek.value)} in {MAIN} <Src r={r27.zelfstandigenaftrek} /> en de overige <a href={`/belastingcijfers-${MAIN}`}>belastingcijfers {MAIN}</a>.
     </p>
 
