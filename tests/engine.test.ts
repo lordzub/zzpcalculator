@@ -65,8 +65,8 @@ describe('hand-checked examples', () => {
 describe('rechtsvermoeden', () => {
   const r27 = getRules(2027);
   it('exactly at the threshold counts as under (ten hoogste)', () => {
-    expect(checkTarief({ mode: 'uurtarief', uurtarief: 39 }, r27).onderDrempel).toBe(true);
-    expect(checkTarief({ mode: 'uurtarief', uurtarief: 39.01 }, r27).onderDrempel).toBe(false);
+    expect(checkTarief({ mode: 'uurtarief', uurtarief: 38 }, r27).onderDrempel).toBe(true);
+    expect(checkTarief({ mode: 'uurtarief', uurtarief: 38.01 }, r27).onderDrempel).toBe(false);
   });
   it('fixed fee converts to an effective hourly rate', () => {
     const r = checkTarief({ mode: 'vast', bedrag: 6000, uren: 160 }, r27);

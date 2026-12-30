@@ -138,10 +138,10 @@
     "source": "https://www.sra.nl/~/media/SRAnieuwsbank/Documenten/MMM/Miljoenennota/Special-Miljoenennota-2027-DDJ"
   },
   "gebruikelijkLoon": {
-    "value": 60000,
-    "status": "definitief",
-    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html",
-    "note": "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889), art. II, onderdeel A: in art. 12a, eerste lid, onderdeel c, Wet LB 1964 wordt € 58.000 vervangen door € 60.000, per 1 januari 2027. Bevestigd door de Belastingdienst (Fiscale informatie 2027)."
+    "value": 58000,
+    "status": "voorlopig",
+    "source": "https://www.kvk.nl/geldzaken/belastingtarieven-2026/",
+    "note": "Het bedrag voor 2027 wordt eind december gepubliceerd; tot dan rekenen we met het bedrag van 2026."
   },
   "korOmzetgrens": {
     "value": 20000,
@@ -149,9 +149,9 @@
     "source": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/kor-voorwaarden"
   },
   "rechtsvermoedenDrempel": {
-    "value": 39,
-    "status": "definitief",
-    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-44362.html",
-    "note": "Regeling SZW van 8 december 2026 (Stcrt. 2026, 44362), art. II, onderdeel B: in art. 7:610aa, eerste lid, BW wordt € 38 vervangen door € 39, per 1 januari 2027 (120% van het minimumloon van € 15,29, met opslagen, naar boven afgerond). Op 31 december 2026 geldt € 38."
+    "value": 38,
+    "status": "voorlopig",
+    "source": "https://ondernemersplein.overheid.nl/wetswijzigingen/laag-uurtarief-van-zzper-kan-leiden-tot-arbeidsovereenkomst/",
+    "note": "€38 sinds 1 januari 2026. Het bedrag wordt geïndexeerd; per 1 januari 2027 mogelijk rond €39."
   }
 }

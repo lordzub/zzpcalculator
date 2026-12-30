@@ -7,7 +7,7 @@ const r25 = getRules(2025), r26 = getRules(2026), r27 = getRules(2027);
 const eur = (n: number) => new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
 
 const tools = [
-  { href: '/rechtsvermoeden-check', title: 'Val je onder het rechtsvermoeden?', text: `Check je uurtarief, of een lijst tarieven, tegen de grens van ${eur(r27.rechtsvermoedenDrempel.value ?? 38)} die vanaf 1 januari 2027 geldt (op 31 december 2026: ${eur(r26.rechtsvermoedenDrempel.value ?? 38)}).` },
+  { href: '/rechtsvermoeden-check', title: 'Val je onder het rechtsvermoeden?', text: `Check je uurtarief, of een lijst tarieven, tegen de grens van ${eur(r27.rechtsvermoedenDrempel.value ?? 38)} die vanaf 31 december 2026 geldt.` },
   { href: '/netto-inkomen-zzp', title: 'Netto inkomen zzp', text: 'Wat houd je over van je winst? Zie 2025, 2026 en 2027 naast elkaar, met elke aftrekpost en korting.' },
   { href: '/zelfstandigenaftrek-2027', title: 'Zelfstandigenaftrek 2027', text: `De aftrek daalt naar ${eur(r27.zelfstandigenaftrek.value)}. Bereken wat dat jou netto kost.` },
   { href: '/uurtarief-berekenen-zzp', title: 'Uurtarief berekenen', text: 'Van gewenst netto inkomen naar het uurtarief dat je minimaal nodig hebt.' },
@@ -18,12 +18,12 @@ const timeline = [
   { when: '1 januari 2025', what: `Zelfstandigenaftrek ${eur(r25.zelfstandigenaftrek.value)}. De Belastingdienst handhaaft weer op schijnzelfstandigheid (wet DBA).` },
   { when: '1 januari 2026', what: `Zelfstandigenaftrek ${eur(r26.zelfstandigenaftrek.value)}.` },
   { when: '31 december 2026', what: `Rechtsvermoeden van een arbeidsovereenkomst bij een uurtarief tot en met ${eur(r26.rechtsvermoedenDrempel.value ?? 38)}.` },
-  { when: '1 januari 2027', what: `Zelfstandigenaftrek ${eur(r27.zelfstandigenaftrek.value)}. Grens rechtsvermoeden ${eur(r27.rechtsvermoedenDrempel.value ?? 38)} per uur. Voorstel: startersaftrek omlaag naar ${eur(r27.startersaftrek.value)}.` },
+  { when: '1 januari 2027', what: `Zelfstandigenaftrek ${eur(r27.zelfstandigenaftrek.value)}. Voorstel: startersaftrek omlaag naar ${eur(r27.startersaftrek.value)}.` },
 ];
 
 const description = 'Gratis rekenhulpen voor zzp\'ers met de regels van 2025, 2026 en 2027: rechtsvermoeden-check, netto inkomen, zelfstandigenaftrek, uurtarief en BV of eenmanszaak. Met bronnen bij elke uitkomst.';
 ---
-<Layout title={`${SITE.name}: rekenhulpen voor zzp'ers (2025-2027)`} description={description} updated="2026-12-30"
+<Layout title={`${SITE.name}: rekenhulpen voor zzp'ers (2025-2027)`} description={description} updated="2026-10-19"
   jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: 'https://' + SITE.domain, inLanguage: 'nl-NL' }]}>
   <div class="wrap hero">
     <h1>Rekenhulpen voor zzp'ers, met de regels van 2025, 2026 en 2027</h1>
