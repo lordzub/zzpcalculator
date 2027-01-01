@@ -12,7 +12,7 @@ const ALL: Record<number, YearRules> = {
 export const YEARS = Object.keys(ALL).map(Number).sort();
 
 /** The year tools open on. Switch on 1 January. */
-export const DEFAULT_YEAR = 2026;
+export const DEFAULT_YEAR = 2027;
 
 /** Refuses to calculate for a missing year instead of silently falling back. */
 export function getRules(year: number): YearRules {

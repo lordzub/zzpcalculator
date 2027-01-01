@@ -18,7 +18,7 @@ export const GET: APIRoute = () => {
     ...SITE.tools.map((t) => `- [${t.title}](${b}${t.href})`),
     '',
     '## Rekenhulpen vooraf invullen',
-    `Rekenhulpen accepteren query-parameters, bijvoorbeeld ${b}/netto-inkomen-zzp?omzet=60000&kosten=5000&uren=1400&starter=0&jaar=2026 of ${b}/rechtsvermoeden-check?jaar=2027&modus=uur&tarief=38.`,
+    `Rekenhulpen accepteren query-parameters, bijvoorbeeld ${b}/netto-inkomen-zzp?omzet=60000&kosten=5000&uren=1400&starter=0&jaar=2027 of ${b}/rechtsvermoeden-check?jaar=2027&modus=uur&tarief=38.`,
     '',
     '## Belastingcijfers per jaar',
     ...YEARS.map((y) => `- [Belastingcijfers zzp ${y}](${b}/belastingcijfers-${y}): alle tarieven, aftrekposten en grenzen met bron ([JSON](${b}/data/belasting-${y}.json))`),

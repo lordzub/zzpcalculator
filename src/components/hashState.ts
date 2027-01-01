@@ -1,7 +1,7 @@
 // Shareable results: non-personal inputs live in the URL hash fragment,
 // which browsers never send to the server.
 
-// Query parameters (?omzet=60000&jaar=2026) also pre-fill a tool, so a link to a
+// Query parameters (?omzet=60000&jaar=2027) also pre-fill a tool, so a link to a
 // specific scenario can be built by a person or an AI assistant. The hash wins when both are set.
 export function readHash<T extends Record<string, unknown>>(defaults: T): T {
   if (typeof location === 'undefined') return defaults;

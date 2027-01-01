@@ -12,7 +12,7 @@ export function getStaticPaths() {
   return NETTO_WINST.map((w) => ({ params: { slug: nettoSlug(w) }, props: { winst: w } }));
 }
 const { winst } = Astro.props as { winst: number };
-const MAIN = 2026;
+const MAIN = 2027;
 const res = YEARS.map((y) => ({ y, rules: getRules(y), r: nettoEenmanszaak({ omzet: winst, kosten: 0, uren: NETTO_UREN, starter: false }, getRules(y)) }));
 const main = res.find((x) => x.y === MAIN)!;
 const first = res[0], last = res[res.length - 1];

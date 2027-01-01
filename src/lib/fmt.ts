@@ -24,4 +24,4 @@ export const toolLink = (path: string, params: Record<string, string | number | 
 };
 
 /** Date the content and figures were last reviewed. Update when figures change. */
-export const CONTENT_UPDATED = '2026-10-19';
+export const CONTENT_UPDATED = '2027-01-01';

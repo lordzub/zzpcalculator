@@ -12,7 +12,7 @@ export function getStaticPaths() {
   return BV_WINST.map((w) => ({ params: { slug: bvSlug(w) }, props: { winst: w } }));
 }
 const { winst } = Astro.props as { winst: number };
-const MAIN = 2026;
+const MAIN = 2027;
 const rules = getRules(MAIN);
 const alles = vergelijkBv({ winst, levensbehoefte: 0, extraKostenBv: BV_EXTRA, uitkeren: 'alles' }, rules);
 const behoefte = Math.round(alles.eenmanszaak.netto * 0.75 / 1000) * 1000;

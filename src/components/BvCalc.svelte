@@ -6,7 +6,7 @@
   import Tape from './Tape.svelte';
   import { src } from './tape';
 
-  const defaults = { jaar: 2026, winst: 120000, behoefte: 55000, extra: 2500, uitkeren: 'behoefte', jaren: 5 };
+  const defaults = { jaar: 2027, winst: 120000, behoefte: 55000, extra: 2500, uitkeren: 'behoefte', jaren: 5 };
   let s = $state({ ...defaults });
   let ready = $state(false);
   let copied = $state(false);

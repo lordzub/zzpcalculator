@@ -27,7 +27,7 @@ const faq = [
 const jsonLd = [toolSchema(title, new URL('/rechtsvermoeden-check', 'https://' + SITE.domain).href, description), faqSchema(faq)];
 
 ---
-<Layout title={`${title} | ${SITE.name}`} description={description} updated="2026-10-19" jsonLd={jsonLd} crumbs={[{ name: 'Tariefcheck', href: '/rechtsvermoeden-check' }]}>
+<Layout title={`${title} | ${SITE.name}`} description={description} updated="2027-01-01" jsonLd={jsonLd} crumbs={[{ name: 'Tariefcheck', href: '/rechtsvermoeden-check' }]}>
   <div class="wrap hero">
     <h1>Val je onder het rechtsvermoeden?</h1>
     <Answer><p>Vanaf <strong>31 december 2026</strong> wordt bij een uurtarief van <strong>{eur0(d)} of lager</strong> (zonder btw) vermoed dat je in loondienst werkt <Src r={r.rechtsvermoedenDrempel} />. Check hieronder je tarief, een vaste prijs of een hele lijst tegelijk, of bekijk de <a href="/rechtsvermoeden-check/tarieven">tabel met tarieven</a>.</p></Answer>
@@ -36,7 +36,7 @@ const jsonLd = [toolSchema(title, new URL('/rechtsvermoeden-check', 'https://' +
 
   <div class="wrap content prose">
     <h2>Wat verandert er?</h2>
-    <p>Op 31 december 2026 gaat de wet in die een rechtsvermoeden van een arbeidsovereenkomst invoert voor werkenden met een laag uurtarief. Verdien je {eur0(d)} per uur of minder, dan wordt aangenomen dat je in loondienst werkt. Het tarief is zonder btw.</p>
+    <p>Sinds 31 december 2026 geldt de wet die een rechtsvermoeden van een arbeidsovereenkomst invoert voor werkenden met een laag uurtarief. Verdien je {eur0(d)} per uur of minder, dan wordt aangenomen dat je in loondienst werkt. Het tarief is zonder btw.</p>
     <p>Een vermoeden is geen eindoordeel. Wie het oneens is, moet aantonen dat het om een echte opdracht gaat. Dat kan bijvoorbeeld als je vrij bent in hoe en wanneer je werkt, eigen klanten hebt en ondernemersrisico loopt.</p>
 
     <h2>Wat betekent het voor jou?</h2>
